@@ -1,0 +1,7 @@
+rasterio
+numpy
+geopandas
+matplotlib
+scipy
+shapely
+scikit-image
